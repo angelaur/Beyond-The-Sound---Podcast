@@ -120,6 +120,40 @@ section p {
     }
 
 
+.social-floating {
+  position: fixed;
+  top: 50%;
+  left: 30px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 999;
+}
+
+.social-floating a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  padding: 0;
+  transition: transform 0.3s, box-shadow 0.3s;
+  background: transparent;
+}
+
+.social-floating a img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+}
+
+.social-floating a:hover {
+  transform: scale(1.1);
+}
+
 
   </style>
 </head>
@@ -132,6 +166,14 @@ section p {
       <a href="aboutus.html">About us</a>
     </nav>
   </header>
+
+
+  <div class="social-floating">
+    <a href="https://www.instagram.com/beyondthesound__?igsh=NjkxeWtjZTBob21s&utm_source=qr" target="_blank"><img src="instagram-logo.png" alt="Instagram"></a>
+    <a href="https://www.facebook.com/profile.php?id=61584209727915" target="_blank"><img src="facebook-logo.png" alt="Facebook"></a>
+    <a href="https://www.youtube.com/@BeyondtheSound16/streams" target="_blank"><img src="youtube-logo.png" alt="Youtube"></a>
+  </div>
+
 
   <button class="back-top" id="backToTop">↑ Back to Top</button>
 
